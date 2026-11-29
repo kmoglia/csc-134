@@ -1,5 +1,6 @@
 /*
 M1HW1 - Movie Talk
+Katherine Moglia
 This program uses variables and cout to talk about a movie.
 Uses int, double, and string variables.
 
