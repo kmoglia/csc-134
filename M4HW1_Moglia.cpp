@@ -1,6 +1,6 @@
 // CSC 134
 // M4HW1 - Gold
-// Moglia
+// Katherine Moglia
 // 11/5/2026
 // Prints a times table for a number the user picks (1 to 12).
 // Uses input validation so the user has to enter a valid number.
