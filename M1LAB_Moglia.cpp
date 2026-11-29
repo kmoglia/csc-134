@@ -1,5 +1,6 @@
 /*
 M1LAB - Apple Sales
+Katherine Moglia
 This program advertises an apple salesperson's products. It shows
 the store name, how many apples she has for sale, the price per
 apple, and the total price if someone bought all of them at once.
