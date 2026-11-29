@@ -4,7 +4,7 @@ using namespace std;
 
 // CSC 134
 // M5T1 - Basic Functions
-// Kat
+// Katherine Moglia
 // 11/9/26
 
 // Goal -
